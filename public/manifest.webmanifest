@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "FreshMatch Tomato Market",
+  "short_name": "FreshMatch",
+  "description": "Connect local tomato farmers with nearby buyers before produce spoils.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F7F5",
+  "theme_color": "#C83226",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

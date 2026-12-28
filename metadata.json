@@ -1,0 +1,6 @@
+{
+  "name": "FreshMatch",
+  "description": "Connect local tomato farmers with nearby kirana stores and restaurants before produce spoils, with offline-first entry, deterministic matching, multilingual AI text/voice extraction, and scenario evaluation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
